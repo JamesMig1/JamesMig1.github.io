@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Cardenas;James;;;
+FN:James Cardenas
+ORG:My Insurance Group
+TITLE:Co-owner
+TEL;TYPE=CELL,VOICE:+1-210-378-9534
+TEL;TYPE=WORK,VOICE:+1-210-708-3203
+EMAIL;TYPE=WORK:James@myinsurancegroup.com
+ADR;TYPE=WORK:;Suite 210;18587 Sigma Rd;San Antonio;TX;78258;USA
+URL:https://jamescardenas.com
+NOTE:Instagram: @InsuranceAgentInAnM2
+END:VCARD
